@@ -1,0 +1,198 @@
+export const translations = {
+  tr: {
+    nav: {
+      treatments: 'Tedaviler',
+      about: 'Hakkımızda',
+      process: 'Süreç',
+      testimonials: 'Yorumlar',
+      contact: 'İletişim',
+      consultation: 'Ücretsiz Konsültasyon',
+      callNow: 'Hemen Arayın',
+    },
+    hero: {
+      badge: "Türkiye'nin Lider Sağlık Turizmi Platformu",
+      titlePre: 'Sağlığınız İçin',
+      titlePost: 'Sınırları Ortadan Kaldırın.',
+      subtitle: "Türkiye'nin en seçkin cerrahları ve JCI akrediteli hastaneleriyle, tedavi sürecinizi 5 yıldızlı bir konforla birleştiriyoruz.",
+      ctaPrimary: 'Ücretsiz Konsültasyon Al',
+      ctaSecondary: 'Hastaneleri İncele',
+      stat1: '25+ Yıl Tecrübe',
+      stat2: 'Multidisipliner Yaklaşım',
+      stat3: 'JCI Akredite',
+      activeConsultants: 'Şu an 12 Danışman Aktif',
+    },
+    services: {
+      title: 'Hizmet Alanlarımız',
+      subtitle: 'En son teknoloji ve uzman kadromuzla sunduğumuz branşlarımızı inceleyin.',
+      hair: {
+        title: 'Saç Ekimi',
+        desc: 'En gelişmiş FUE ve Sapphire teknikleri ile kalıcı ve doğal sonuçlar.',
+      },
+      dental: {
+        title: 'Diş Estetiği',
+        desc: 'Gülüş tasarımı, implant ve porselen lamine ile hayalinizdeki gülüşe kavuşun.',
+      },
+      rhino: {
+        title: 'Burun Estetiği',
+        desc: 'Hem fonksiyonel hem de estetik açıdan mükemmel uyum sağlayan operasyonlar.',
+      },
+      eye: {
+        title: 'Göz Estetiği',
+        desc: 'Daha canlı ve genç bakışlar için uzman dokunuşlar.',
+      },
+      medical: {
+        title: 'Medikal Estetik',
+        desc: 'Cilt gençleştirme ve ameliyatsız güzellik çözümleri.',
+      },
+      vip: {
+        title: 'VIP Transfer',
+        desc: 'Havalimanı, otel ve klinik arası tüm ulaşımınız tarafımızca sağlanır.',
+      },
+      action: 'İncele',
+    },
+    process: {
+      title: 'Neden Bizi Seçmelisiniz?',
+      subtitle: 'Güvenilir ve şeffaf hizmet anlayışımızla yanınızdayız.',
+      step1: {
+        title: 'Ücretsiz Konsültasyon',
+        desc: 'Bizimle iletişime geçin ve uzmanlarımızın tıbbi durumunuzu ücretsiz değerlendirmesini sağlayın.',
+      },
+      step2: {
+        title: 'Kişiselleştirilmiş Plan',
+        desc: 'Bütçenize ve ihtiyaçlarınıza uygun tedavi, otel ve transfer planını hazırlayalım.',
+      },
+      step3: {
+        title: 'VIP Varış & Tedavi',
+        desc: 'Havalimanından VIP araçlarımızla alınarak lüks otelinize ve tedavi merkezinize ulaştırılırsınız.',
+      },
+      step4: {
+        title: 'Sonuç & Takip',
+        desc: 'Tedavi sonrası süreçte yanınızdayız. Ülkenize döndükten sonra bile takibinizi yapıyoruz.',
+      },
+    },
+    contact: {
+      title: 'Yeni Bir Başlangıç İçin Danışmanımızla Görüşün',
+      subtitle: 'Uzman danışmanlarımız size en uygun tedavi planını hazırlamak için hazır bekliyor.',
+      phone: 'Telefon',
+      email: 'E-posta',
+      formTitle: 'Ücretsiz Danışmanlık',
+      nameLabel: 'Ad Soyad',
+      emailLabel: 'E-posta',
+      messageLabel: 'Mesajınız',
+      placeholderName: 'John Doe',
+      placeholderEmail: 'john@example.com',
+      placeholderMessage: 'Tedavi hakkında merak ettikleriniz...',
+      submit: 'Talep Gönder',
+    },
+    footer: {
+      about: 'Global ölçekte sağlık hizmetleri sunan, hasta memnuniyetini odağına alan lider sağlık turizmi kuruluşu.',
+      linksTitle: 'Hızlı Bağlantılar',
+      servicesTitle: 'Popüler Tedaviler',
+      newsletterTitle: 'Bülten Kayıt',
+      newsletterBtn: 'Kayıt',
+      copyright: '© 2026 MedOcean Global. Tüm hakları saklıdır.',
+      kvkk: 'KVKK',
+      cookies: 'Çerezler',
+      legal: 'Yasal',
+    },
+  },
+  en: {
+    nav: {
+      treatments: 'Treatments',
+      about: 'About Us',
+      process: 'Process',
+      testimonials: 'Testimonials',
+      contact: 'Contact',
+      consultation: 'Free Consultation',
+      callNow: 'Call Now',
+    },
+    hero: {
+      badge: "Turkey's Leading Health Tourism Platform",
+      titlePre: 'For Your Health',
+      titlePost: 'Remove the Boundaries.',
+      subtitle: 'Combining your treatment process with 5-star comfort, with the most distinguished surgeons and JCI accredited hospitals in Turkey.',
+      ctaPrimary: 'Get Free Consultation',
+      ctaSecondary: 'Examine Hospitals',
+      stat1: '25+ Years Experience',
+      stat2: 'Multidisciplinary Approach',
+      stat3: 'JCI Accredited',
+      activeConsultants: '12 Consultants Active Now',
+    },
+    services: {
+      title: 'Our Service Areas',
+      subtitle: 'Examine our branches offered with the latest technology and our expert staff.',
+      hair: {
+        title: 'Hair Transplant',
+        desc: 'Permanent and natural results with the most advanced FUE and Sapphire techniques.',
+      },
+      dental: {
+        title: 'Dental Aesthetics',
+        desc: 'Achieve the smile of your dreams with smile design, implants, and porcelain laminae.',
+      },
+      rhino: {
+        title: 'Nose Surgery',
+        desc: 'Operations that provide perfect harmony both functionally and aesthetically.',
+      },
+      eye: {
+        title: 'Eye Aesthetics',
+        desc: 'Expert touches for more vibrant and youthful eyes.',
+      },
+      medical: {
+        title: 'Medical Aesthetics',
+        desc: 'Skin rejuvenation and non-surgical beauty solutions.',
+      },
+      vip: {
+        title: 'VIP Transfer',
+        desc: 'All your transportation between airport, hotel, and clinic is provided by us.',
+      },
+      action: 'Examine',
+    },
+    process: {
+      title: 'Why Choose Us?',
+      subtitle: 'We are with you with our reliable and transparent service approach.',
+      step1: {
+        title: 'Free Consultation',
+        desc: 'Contact us and have our experts evaluate your medical condition for free.',
+      },
+      step2: {
+        title: 'Personalized Plan',
+        desc: 'Let us prepare a treatment, hotel, and transfer plan that fits your budget and needs.',
+      },
+      step3: {
+        title: 'VIP Arrival & Treatment',
+        desc: 'You will be picked up from the airport with our VIP vehicles and reaches your luxury hotel and treatment center.',
+      },
+      step4: {
+        title: 'Result & Follow-up',
+        desc: 'We are with you in the post-treatment process. We follow up even after you return to your country.',
+      },
+    },
+    contact: {
+      title: 'Talk to Our Consultant for a New Beginning',
+      subtitle: 'Our expert consultants are waiting ready to prepare the most suitable treatment plan for you.',
+      phone: 'Phone',
+      email: 'Email',
+      formTitle: 'Free Consultation',
+      nameLabel: 'Full Name',
+      emailLabel: 'Email',
+      messageLabel: 'Your Message',
+      placeholderName: 'John Doe',
+      placeholderEmail: 'john@example.com',
+      placeholderMessage: 'What you are wondering about the treatment...',
+      submit: 'Send Request',
+    },
+    footer: {
+      about: 'A leading health tourism organization providing health services on a global scale, focusing on patient satisfaction.',
+      linksTitle: 'Quick Links',
+      servicesTitle: 'Popular Treatments',
+      newsletterTitle: 'Newsletter Signup',
+      newsletterBtn: 'Signup',
+      copyright: '© 2026 MedOcean Global. All rights reserved.',
+      kvkk: 'Privacy Policy',
+      cookies: 'Cookies',
+      legal: 'Legal',
+    },
+  },
+};
+
+export type Language = 'tr' | 'en';
