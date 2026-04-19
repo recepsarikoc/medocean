@@ -12,12 +12,17 @@ export default function Footer() {
           <div className="space-y-6">
             <div className="flex items-center gap-1 group">
               <img 
-                src="/logo.png" 
+                src="logo.png" 
                 alt="MedOcean Logo" 
                 className="h-12 w-auto object-contain"
                 onError={(e) => {
-                  e.currentTarget.style.display = 'none';
-                  e.currentTarget.parentElement?.querySelector('.logo-fallback-footer')?.classList.remove('hidden');
+                  const target = e.currentTarget;
+                  if (target.src.endsWith('logo.png')) {
+                    target.src = '/logo.png';
+                  } else {
+                    target.style.display = 'none';
+                    target.parentElement?.querySelector('.logo-fallback-footer')?.classList.remove('hidden');
+                  }
                 }}
               />
               <div className="logo-fallback-footer hidden flex items-center gap-1">

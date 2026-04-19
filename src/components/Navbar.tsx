@@ -33,13 +33,18 @@ export default function Navbar() {
         <div className="flex items-center gap-1 group">
           <a href="/" className="flex items-center gap-3">
              <img 
-               src="/logo.png" 
+               src="logo.png" 
                alt="MedOcean Logo" 
                className="h-10 w-auto object-contain"
                onError={(e) => {
-                 // Fallback if logo.png is not found
-                 e.currentTarget.style.display = 'none';
-                 e.currentTarget.parentElement?.querySelector('.logo-fallback')?.classList.remove('hidden');
+                 console.log('Logo failed to load at logo.png, trying /logo.png');
+                 const target = e.currentTarget;
+                 if (target.src.endsWith('logo.png')) {
+                   target.src = '/logo.png';
+                 } else {
+                   target.style.display = 'none';
+                   target.parentElement?.querySelector('.logo-fallback')?.classList.remove('hidden');
+                 }
                }}
              />
              <div className="logo-fallback hidden flex items-center gap-2">
@@ -75,10 +80,10 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-4">
           <button 
             onClick={() => setLang(lang === 'tr' ? 'en' : 'tr')}
-            className="flex items-center gap-2 text-[14px] font-bold text-slate-500 hover:text-primary px-3 py-2 rounded-lg transition-colors bg-slate-50 border border-slate-200"
+            className="flex items-center gap-2 text-[14px] font-bold text-slate-700 hover:text-primary px-4 py-2 rounded-full transition-all bg-white border border-slate-200 hover:border-primary/30 hover:shadow-sm"
           >
-            <Globe className="w-4 h-4" />
-            {lang.toUpperCase()}
+            <Globe className="w-4 h-4 text-primary" />
+            <span className="min-w-[40px] text-center">{lang === 'tr' ? 'English' : 'Türkçe'}</span>
           </button>
           <button className="bg-primary text-white px-6 py-2.5 rounded-[6px] text-[14px] font-bold hover:bg-primary/90 transition-all shadow-md shadow-primary/20">
             {t.nav.consultation}
@@ -119,10 +124,10 @@ export default function Navbar() {
                   setLang(lang === 'tr' ? 'en' : 'tr');
                   setIsOpen(false);
                 }}
-                className="flex items-center justify-center gap-2 text-lg font-bold text-slate-500 py-4 rounded-xl border border-slate-200 bg-slate-50"
+                className="flex items-center justify-center gap-2 text-lg font-bold text-slate-700 py-4 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 transition-all"
               >
-                <Globe className="w-6 h-6" />
-                Dili Değiştir: {lang === 'tr' ? 'English' : 'Türkçe'}
+                <Globe className="w-6 h-6 text-primary" />
+                {lang === 'tr' ? 'English' : 'Türkçe'}
               </button>
               <button className="bg-primary text-white py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/20">
                 {t.nav.consultation}
